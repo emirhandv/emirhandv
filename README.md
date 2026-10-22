@@ -2,10 +2,10 @@
 
 <div align="center">
 
- [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/emirhanakgns)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/emirhanak)
 <a href="https://discord.com/users/652603022387576843">
-<img alt="askme" src="https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg" />
+
 </a>
 <a  href="mailto:emrhnakgns@gmail.com">
 <img src="https://img.shields.io/badge/Mail-D14836?logo=gmail&logoColor=white"/>

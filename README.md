@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Emirhan. I'm a universty student. </h1>
+<h1 align="center">Hi 👋, I'm Emirhan. I'm a university student. </h1>
 
 <div align="center">
 
